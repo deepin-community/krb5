@@ -32,3 +32,5 @@ CVE-2026-112320.patch
 CVE-2026-112318.patch
 CVE-2026-112316.patch
 debian-local/0009-Fix-t_proxy-helper-for-Python-3.12.patch
+0035-Allow-kpropd-to-bind-even-if-only-loopback-is-config.patch
+0036-Skip-keyring-tests-if-keyring-blocked-by-seccomp.patch
