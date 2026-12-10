@@ -1,3 +1,10 @@
+krb5 (1.20.1-5deepin7) unstable; urgency=medium
+
+  * Allow kpropd to bind even if only loopback is configured.
+  * Skip keyring tests if keyring blocked by seccomp.
+
+ -- Tianyu Chen <sweetyfish@deepin.org>  Thu, 10 Dec 2026 16:12:23 +0800
+
 krb5 (1.20.1-5deepin6) unstable; urgency=medium
 
   * fix(cve): CVE-2026-119079 (high) - Avoid repeated reallocation when
