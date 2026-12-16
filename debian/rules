@@ -114,9 +114,9 @@ override_dh_install-arch:
 
 	docbook-to-man debian/krb5_newrealm.sgml \
 		> debian/krb5-admin-server/usr/share/man/man8/krb5_newrealm.8
-	install -o root -g root -m 755 debian/krb5_newrealm \
+	install -m 755 debian/krb5_newrealm \
 		debian/krb5-admin-server/usr/sbin
-	install -o root -g root -m 644 debian/kdc.conf \
+	install -m 644 debian/kdc.conf \
 		debian/krb5-kdc/usr/share/krb5-kdc/kdc.conf.template
 	ln -s /usr/share/krb5-kdc/kdc.conf.template \
 		debian/krb5-kdc/usr/share/doc/krb5-kdc/examples/kdc.conf

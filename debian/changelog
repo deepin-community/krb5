@@ -1,3 +1,12 @@
+krb5 (1.20.1-5deepin8) unstable; urgency=medium
+
+  * Do not set ownership in debian/rules so we can work without
+    fakeroot, Thanks Guillem Jover for patch and for pointing out
+    that setuid for ksu will still work.
+    https://salsa.debian.org/debian/krb5/-/commit/68d72d0
+
+ -- Tianyu Chen <sweetyfish@deepin.org>  Wed, 16 Dec 2026 13:28:16 +0800
+
 krb5 (1.20.1-5deepin7) unstable; urgency=medium
 
   * Allow kpropd to bind even if only loopback is configured.
